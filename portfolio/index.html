@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali Lahnin · Portfolio</title>
+<meta name="description" content="Portfolio d'Ali Lahnin, étudiant en 1re année de BUT Réseaux et Télécommunications à l'IUT d'Auxerre.">
+<meta name="theme-color" content="#0a1020">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<!-- Fond : une grille fine, éclairée autour de la souris -->
+<div class="grille" aria-hidden="true"></div>
+<div class="grille lumiere" aria-hidden="true"></div>
+<!-- Fond interactif : un réseau de nœuds qui se relient autour de la souris -->
+<canvas id="reseau" aria-hidden="true"></canvas>
+
+<!-- Sommaire sur le côté : numéros, et une ligne qui se remplit avec la lecture -->
+<nav class="sommaire" aria-label="Sections">
+  <span class="piste" aria-hidden="true"><span class="rempli"></span></span>
+  <span class="fond" aria-hidden="true"></span>
+  <span class="pastille" aria-hidden="true"></span>
+  <a class="mag" href="#accueil"><i>00</i>Accueil</a>
+  <a class="mag" href="#profil"><i>01</i>Profil</a>
+  <a class="mag" href="#competences"><i>02</i>Compétences</a>
+  <a class="mag" href="#projets"><i>03</i>Projets</a>
+  <a class="mag" href="#interets"><i>04</i>Intérêts</a>
+  <a class="mag" href="#contact"><i>05</i>Contact</a>
+</nav>
+
+<main id="contenu">
+
+<!-- ACCUEIL -->
+<section id="accueil">
+  <div class="hero-texte">
+    <p class="petit-haut">Portfolio · 2026</p>
+    <h1 aria-label="Ali Lahnin">
+      <span class="ligne" aria-hidden="true"><span style="--i:0">A</span><span style="--i:1">l</span><span style="--i:2">i</span></span>
+      <span class="ligne" aria-hidden="true"><span style="--i:3">L</span><span style="--i:4">a</span><span style="--i:5">h</span><span style="--i:6">n</span><span style="--i:7">i</span><span style="--i:8">n</span><span class="curseur" style="--i:9">.</span></span>
+    </h1>
+    <p class="role apparait" style="--d:.3s">Étudiant en BUT Réseaux &amp; Télécommunications · <span class="offre">je cherche une alternance en réseaux, systèmes ou cybersécurité pour septembre 2027.</span></p>
+    <p class="desc apparait" style="--d:.35s">Je travaille sur du vrai matériel réseau : switchs et routeurs Cisco, câblage, mesures sous Linux. À côté des cours, je construis mes propres outils en Python et en JavaScript.</p>
+    <div class="cta apparait" style="--d:.4s">
+      <a class="btn plein mag" href="#projets">Voir mes projets<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="btn trait mag" href="CV-Ali-Lahnin.pdf" target="_blank" rel="noopener noreferrer">Mon CV (PDF)</a>
+    </div>
+  </div>
+
+  <aside class="badge apparait" style="--d:.45s" aria-label="En bref">
+    <dl>
+      <div class="cherche"><dt>Recherche</dt><dd>Alternance · septembre 2027<br>Réseaux, systèmes, cybersécurité</dd></div>
+      <div><dt>Formation</dt><dd>BUT R&amp;T, 1<sup>re</sup> année</dd></div>
+      <div><dt>École</dt><dd>IUT d'Auxerre</dd></div>
+      <div><dt>Langues</dt><dd>Français, arabe, anglais courant, espagnol</dd></div>
+      <div><dt>CV</dt><dd><a class="lien-cv" href="CV-Ali-Lahnin.pdf" target="_blank" rel="noopener noreferrer">Télécharger (PDF)</a></dd></div>
+    </dl>
+    <div class="badge-bas" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </aside>
+</section>
+
+<!-- PROFIL -->
+<section id="profil">
+  <header class="tete"><span class="num">01</span><h2><span class="masque"><span>Profil</span></span></h2></header>
+  <p class="chapo chapo-serre attend">Pour mon projet professionnel, j'ai interviewé une ingénieure support réseau IP chez SFR. J'y ai découvert le réseau côté entreprise, notamment le support aux clients professionnels (B2B).</p>
+  <p class="chapo motivation attend">J'ai choisi le BUT R&amp;T parce qu'il ouvre beaucoup de portes : <strong>cybersécurité</strong>, <strong>réseaux</strong>, <strong>Internet des objets et mobilité</strong> et <strong>intelligence artificielle</strong>.</p>
+  <div class="profil-grille">
+    <ol class="frise">
+      <li class="attend"><span class="quand">Depuis 2026</span><h3>BUT Réseaux &amp; Télécommunications</h3><p>IUT d'Auxerre. Réseaux, télécommunications, systèmes et programmation.</p></li>
+      <li class="attend"><span class="quand">Baccalauréat</span><h3>Bac général</h3><p>Spécialités Maths et Physique-Chimie, option Maths expertes.</p></li>
+      <li class="attend"><span class="quand">2023</span><h3>Stage chez Carrefour Express</h3><p>Chenôve. Accueil des clients, mise en rayon et travail en équipe dans un magasin de proximité.</p></li>
+    </ol>
+    <div class="outils">
+      <div class="attend"><h3>Réseaux</h3><p>Cisco IOS, Packet Tracer, VLAN, 802.1Q, IPv4, TFTP</p></div>
+      <div class="attend"><h3>Systèmes et code</h3><p>Linux, Windows, Python, HTML, CSS, PowerShell, Bash</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPÉTENCES -->
+<section id="competences">
+  <header class="tete"><span class="num">02</span><h2><span class="masque"><span>Compétences</span></span></h2></header>
+  <p class="chapo attend">Trois compétences du BUT et ce que j'ai réalisé pour chacune.</p>
+  <div class="accordeon">
+    <article class="pli attend ouvert">
+      <button type="button" class="pli-tete" aria-expanded="true">
+        <span class="code">R1.03</span><span class="nom">Administrer</span><span class="resume">Routage inter-VLAN sur Cisco</span><span class="fleche" aria-hidden="true"></span>
+      </button>
+      <div class="pli-corps"><div>
+        <p>En salle de TP, sur de vrais switchs et routeurs Cisco : deux VLAN répartis sur deux switchs, reliés par un trunk. Le routeur a une sous-interface 802.1Q par VLAN, ce qui permet aux deux réseaux de communiquer.</p>
+        <ol class="etapes"><li><b>1</b>Plan d'adressage et schéma</li><li><b>2</b>VLAN, trunk et sous-interfaces</li><li><b>3</b>Test avant / après</li></ol>
+        <figure class="fig schema"><svg viewBox="0 0 760 322" role="img" aria-label="Schéma du réseau : le routeur Routeur_A relié en trunk au Switch0, lui-même relié en trunk au Switch1 ; trois PC sur chaque switch, répartis entre le VLAN 10 et le VLAN 20"><path d="M380 74 V112 H190 V152" class="trunk"/><path d="M260 174 H500" class="trunk"/><text x="286" y="104" class="port">trunk · Fa0/20</text><text x="380" y="166" class="port">trunk · Fa0/21</text><g class="v10"><path d="M190 196 V228 H80 V258" class="lien-pc"/><circle cx="80" cy="258" r="3"/><rect x="28" y="258" width="104" height="50" rx="12"/><text x="80" y="279">PC1</text><text x="80" y="297" class="ip">192.168.10.12</text></g><g class="v10"><path d="M190 196 V258" class="lien-pc"/><circle cx="190" cy="258" r="3"/><rect x="138" y="258" width="104" height="50" rx="12"/><text x="190" y="279">PC2</text><text x="190" y="297" class="ip">192.168.10.10</text></g><g class="v20"><path d="M190 196 V228 H300 V258" class="lien-pc"/><circle cx="300" cy="258" r="3"/><rect x="248" y="258" width="104" height="50" rx="12"/><text x="300" y="279">PC3</text><text x="300" y="297" class="ip">192.168.20.10</text></g><g class="v10"><path d="M570 196 V228 H460 V258" class="lien-pc"/><circle cx="460" cy="258" r="3"/><rect x="408" y="258" width="104" height="50" rx="12"/><text x="460" y="279">PC4</text><text x="460" y="297" class="ip">192.168.10.11</text></g><g class="v20"><path d="M570 196 V258" class="lien-pc"/><circle cx="570" cy="258" r="3"/><rect x="518" y="258" width="104" height="50" rx="12"/><text x="570" y="279">PC5</text><text x="570" y="297" class="ip">192.168.20.11</text></g><g class="v20"><path d="M570 196 V228 H680 V258" class="lien-pc"/><circle cx="680" cy="258" r="3"/><rect x="628" y="258" width="104" height="50" rx="12"/><text x="680" y="279">PC6</text><text x="680" y="297" class="ip">192.168.20.12</text></g><g class="equip"><rect x="225" y="16" width="310" height="58" rx="14"/><text x="380" y="40">Routeur_A</text><text x="380" y="60" class="ip">.10 → 192.168.10.2  ·  .20 → 192.168.20.2</text></g><g class="equip"><rect x="120" y="152" width="140" height="44" rx="14"/><text x="190" y="179">Switch0</text></g><g class="equip"><rect x="500" y="152" width="140" height="44" rx="14"/><text x="570" y="179">Switch1</text></g></svg><figcaption>Le schéma : <b class="t10">VLAN 10 Enseignants</b> et <b class="t20">VLAN 20 Étudiants</b>, sur deux switchs.</figcaption></figure>
+        <div class="duo">
+          <figure class="fig"><button type="button" class="zoom" aria-label="Agrandir : Ping de PC2 vers PC5 : hôte de destination injoignable"><img src="img/preuves/vlan-ping-ko.jpg" width="1100" height="256" loading="lazy" alt="Ping de PC2 vers PC5 : hôte de destination injoignable"></button><figcaption><span class='ko'>Avant</span> PC2 (VLAN 10) ne joint pas PC5 (VLAN 20) : 100 % de perte.</figcaption></figure>
+          <figure class="fig"><button type="button" class="zoom" aria-label="Agrandir : Ping de PC3 vers PC4 : trois réponses avec un TTL de 63"><img src="img/preuves/vlan-ping-ok.jpg" width="1100" height="237" loading="lazy" alt="Ping de PC3 vers PC4 : trois réponses avec un TTL de 63"></button><figcaption><span class='ok'>Après</span> Réponses avec un TTL de 63 au lieu de 64 : le paquet est bien passé par le routeur.</figcaption></figure>
+        </div>
+        <div class="duo">
+          <figure class="fig"><button type="button" class="zoom" aria-label="Agrandir : Configuration de la sous-interface Gi0/0/0.10 : encapsulation dot1q 10 puis adresse IP"><img src="img/preuves/vlan-config.jpg" width="554" height="118" loading="lazy" alt="Configuration de la sous-interface Gi0/0/0.10 : encapsulation dot1q 10 puis adresse IP"></button><figcaption>Sous-interface du VLAN 10. Erreur corrigée : le masque oublié donnait « % Incomplete command ».</figcaption></figure>
+          <figure class="fig"><button type="button" class="zoom" aria-label="Agrandir : Résultat de show vlan : ports Fa0/1 et Fa0/2 dans Enseignants, Fa0/3 et Fa0/4 dans Etudiants"><img src="img/preuves/vlan-show.jpg" width="755" height="301" loading="lazy" alt="Résultat de show vlan : ports Fa0/1 et Fa0/2 dans Enseignants, Fa0/3 et Fa0/4 dans Etudiants"></button><figcaption>Vérification avec <code>show vlan</code> : chaque port est dans le bon VLAN.</figcaption></figure>
+        </div>
+        <div class="bloc-stp">
+          <figure class="fig photo"><button type="button" class="zoom" aria-label="Agrandir : Photo des deux switchs reliés par deux câbles, le port bloqué est entouré en rouge"><img src="img/preuves/stp-switchs.jpg" width="473" height="630" loading="lazy" alt="Photo des deux switchs reliés par deux câbles, le port bloqué est entouré en rouge"></button><figcaption>Le port entouré est bloqué par STP pour éviter une boucle.</figcaption></figure>
+          <div>
+            <p><strong>Spanning Tree.</strong> Deux câbles relient les switchs. Pendant un ping, on débranche le lien actif : le lien de secours reprend le trafic au bout de</p>
+            <p class="chrono" aria-label="30,72 secondes">30,72<span> s</span></p>
+            <p>C'est le délai normal du STP classique (802.1D) : le port passe par les états d'écoute puis d'apprentissage avant de transmettre. Sa version rapide, le RSTP (802.1w), bascule en général en quelques secondes au plus.</p>
+            <p>On a ensuite forcé le choix du pont racine en baissant sa priorité à 4096.</p>
+          </div>
+        </div>
+        <p>Réinvesti dans la SAÉ 1.02 : diagnostic et correction de trois pannes sur le réseau du bâtiment MUBA.</p>
+        <p class="pied">Cisco IOS · VLAN · 802.1Q · STP · TFTP · en binôme <span>AC11.03, AC11.04, AC11.05</span></p>
+      </div></div>
+    </article>
+    <article class="pli attend">
+      <button type="button" class="pli-tete" aria-expanded="false">
+        <span class="code">R1.02</span><span class="nom">Connecter</span><span class="resume">Câblage RJ45 et mesure de débit</span><span class="fleche" aria-hidden="true"></span>
+      </button>
+      <div class="pli-corps"><div>
+        <p>Sertissage d'un câble Ethernet droit et d'un câble croisé, puis contrôle au testeur, broche par broche.</p>
+        <figure class="fig cable"><div class="fils" aria-hidden="true"><span class="f1"></span><span class="f2"></span><span class="f3"></span><span class="f4"></span><span class="f5"></span><span class="f6"></span><span class="f7"></span><span class="f8"></span></div><figcaption>Ordre des fils en T568B, broches 1 à 8. Câble droit : 1→1 … 8→8. Câble croisé : 1→3 et 2→6.</figcaption></figure>
+        <p>Mesure du débit avec iperf3 entre deux postes : <strong>933 Mbit/s</strong>, proche du maximum d'un lien Gigabit.</p>
+        <p class="coince"><strong>Ce qui a coincé :</strong> <code>ethtool</code> affichait « Link detected: no » sur l'interface testée, donc impossible de lire le débit théorique pour le comparer. Et iperf a cessé de répondre avant la mesure de la gigue.</p>
+        <div class="jauge" role="img" aria-label="933 Mbit/s mesurés sur un lien de 1000 Mbit/s"><span style="--v:.933"></span><b>933 / 1000 Mbit/s</b></div>
+        <figure class="fig large"><button type="button" class="zoom" aria-label="Agrandir : Serveur iperf3 : environ 933 Mbit/s chaque seconde pendant 7 secondes"><img src="img/preuves/iperf3.jpg" width="819" height="436" loading="lazy" alt="Serveur iperf3 : environ 933 Mbit/s chaque seconde pendant 7 secondes"></button><figcaption>Le serveur iperf3 reçoit environ 933 Mbit/s chaque seconde.</figcaption></figure>
+        <p class="pied">RJ45 · T568B · iperf3 · Linux <span>AC12.03, AC13.01</span></p>
+      </div></div>
+    </article>
+    <article class="pli attend">
+      <button type="button" class="pli-tete" aria-expanded="false">
+        <span class="code">R1.14</span><span class="nom">Programmer</span><span class="resume">Analyse de Fourier en Python</span><span class="fleche" aria-hidden="true"></span>
+      </button>
+      <div class="pli-corps"><div>
+        <p>Programme qui calcule le spectre d'un signal de 2 001 mesures et isole ses trois composantes, à 3,1, 7,8 et 11,0 rad/s, avec les nombres complexes du module <code>cmath</code>.</p>
+        <div class="duo">
+          <figure class="fig"><button type="button" class="zoom" aria-label="Agrandir : Code Python de la fonction F(w) qui calcule la transformée de Fourier"><img src="img/preuves/fourier-code.jpg" width="538" height="262" loading="lazy" alt="Code Python de la fonction F(w) qui calcule la transformée de Fourier"></button><figcaption>La transformée de Fourier, calculée à la main en Python.</figcaption></figure>
+          <figure class="fig"><button type="button" class="zoom" aria-label="Agrandir : Courbe du spectre avec un pic vers 3,14"><img src="img/preuves/fourier-spectre.jpg" width="900" height="749" loading="lazy" alt="Courbe du spectre avec un pic vers 3,14"></button><figcaption>Pour sin(πt), le pic tombe à 3,14 rad/s, c'est-à-dire π.</figcaption></figure>
+        </div>
+        <p>En dehors des cours : <a href="#projets">Al-Firdaws, Sakura Night et un jeu Roblox</a>, mes projets personnels.</p>
+        <p class="pied">Python · cmath · matplotlib <span>AC12.01, AC13.02, AC13.03</span></p>
+      </div></div>
+    </article>
+  </div>
+</section>
+
+<!-- PROJETS -->
+<section id="projets">
+  <header class="tete"><span class="num">03</span><h2><span class="masque"><span>Projets</span></span></h2></header>
+  <p class="chapo attend">Mes projets personnels. Cliquez sur une image pour découvrir le projet en détail.</p>
+  <div class="vitrine">
+    <a class="carte-photo" style="--rot:-2deg" draggable="false" href="https://github.com/Alimdrr/al-firdaws" target="_blank" rel="noopener noreferrer">
+      <span class="cadre"><img draggable="false" src="img/al-firdaws.jpg" width="1400" height="658" loading="lazy" alt="Écran d'accueil de l'application Al-Firdaws : zone pour donner une tâche à l'équipe et fil de discussion des agents"></span>
+      <span class="legende"><b>Al-Firdaws</b><span>Application Windows</span></span>
+      <span class="carte-texte">Une équipe de six assistants IA sur mon PC. 36 vidéos publiées sur 6 chaînes YouTube, et une première réponse positive d'un commerce pour un site.</span>
+    </a>
+    <a class="carte-photo" style="--rot:1.8deg" draggable="false" href="https://github.com/Alimdrr/sakura-night" target="_blank" rel="noopener noreferrer">
+      <span class="cadre"><video draggable="false" src="img/sakura-night.mp4" poster="img/sakura-night-poster.jpg" width="1280" height="656" muted loop playsinline autoplay preload="metadata" aria-label="Fond d'écran animé Sakura Night : un cerisier en fleurs fait de caractères, avec des pétales qui tombent et son reflet dans l'eau, la nuit"></video></span>
+      <span class="legende"><b>Sakura Night</b><span>Thème Windows</span></span>
+      <span class="carte-texte">Un thème Windows complet autour d'un cerisier dessiné en caractères : fond d'écran animé, écran de veille, terminal et navigateur.</span>
+    </a>
+    <div class="carte-photo" style="--rot:-1.4deg" tabindex="0" role="button">
+      <span class="cadre"><img draggable="false" src="img/brick-city.jpg" width="1215" height="708" loading="lazy" alt="Place centrale du jeu Roblox Throw a Brick for a City : fontaine, boutons Throw, Train et Home, et le personnage Bricky qui guide le joueur"></span>
+      <span class="legende"><b>Throw a Brick for a City</b><span>Jeu Roblox</span></span>
+      <span class="carte-texte">On lance une brique avec une jauge de timing, et une ville se construit là où elle atterrit.</span>
+    </div>
+  </div>
+  <div class="projets" hidden>
+    <article class="projet attend">
+      <span class="quand">Projet perso · 2026</span>
+      <h3>Al-Firdaws</h3>
+      <p>Une équipe d'assistants IA qui tourne sur mon PC, dans une application Windows. Six agents ont chacun un rôle : organiser le travail, faire des recherches sur le web avec leurs sources, rédiger du code, créer des images et des vidéos courtes.</p>
+      <p><strong>Résultats :</strong> 36 vidéos publiées sur 6 chaînes YouTube, et une première réponse positive d'un commerce à qui elle a proposé un site.</p>
+      <p class="chaines">La chaîne la plus fournie : <a href="https://www.youtube.com/@LastTraitStanding-1" target="_blank" rel="noopener noreferrer">Last Trait Standing</a> (10 vidéos), plus 5 autres chaînes.</p>
+      <p>Aucune action sensible, comme envoyer un e-mail ou publier, ne part sans mon accord. Tout l'état (tâches, journal, coûts) est enregistré dans une base SQLite.</p>
+      <p class="pied">Python · SQLite · C# · JavaScript</p>
+      <div class="projet-plus" hidden><h4>L'équipe d'IA</h4><ul><li>AMIR organise le travail et vérifie chaque résultat avant de le valider.</li><li>SAFIR fait les recherches sur le web et cite ses sources.</li><li>HADDAD écrit le code et construit des sites web.</li><li>NOUR crée les images, les voix et les vidéos.</li><li>BUSHRA prépare les publications et les e-mails.</li><li>HIKMA surveille le système et propose des améliorations.</li><li>Chaque IA a sa propre voix, et s'entraîne avec des exercices notés automatiquement.</li></ul><h4>Ce qu'elle sait faire</h4><ul><li>Des recherches web avec sources : le code vérifie chaque lien et signale un chiffre absent de la source citée.</li><li>Des vidéos courtes pour cinq chaînes, dont une en 3D rendue avec Blender, avec des voix générées sur mon PC et un contrôle qualité automatique.</li><li>Des sites vitrines pour des commerces : l'IA écrit les textes, le code fait la mise en page et vérifie l'accessibilité (RGAA).</li><li>Des rapports et des notes rangés dans un coffre Obsidian.</li></ul><h4>Sécurité et coûts</h4><ul><li>Une file d'approbation : chaque action sensible attend mon accord, liée exactement à ce qui sera envoyé, à usage unique et avec une date d'expiration.</li><li>Uniquement des modèles d'IA gratuits, choisis par des règles écrites dans le code. Une tâche privée n'est jamais envoyée à un service gratuit.</li><li>Les mots de passe et clés ne sont jamais écrits dans les journaux : un filtre les masque partout.</li></ul><h4>Technique</h4><ul><li>Un serveur Python local qui démarre avec Windows et tourne même quand l'application est fermée.</li><li>Une application Windows en C# (WinForms et WebView2), et une interface web utilisable depuis mon téléphone.</li><li>Toutes les données dans une base SQLite.</li><li>Un serveur MCP pour que Claude Code puisse lui confier des tâches.</li><li>Des tests automatiques pour chaque partie.</li></ul></div>
+      <a class="lien mag" href="https://github.com/Alimdrr/al-firdaws" target="_blank" rel="noopener noreferrer">Voir sur GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </article>
+    <article class="projet attend">
+      <span class="quand">Projet perso · 2026</span>
+      <h3>Sakura Night</h3>
+      <p>Un thème complet pour Windows autour d'un cerisier en fleurs dessiné avec des caractères ASCII. Le fond d'écran animé montre un samouraï et son chat sous les pétales.</p>
+      <p>Le même style habille l'écran de veille, l'écran de verrouillage, les curseurs, le terminal et le navigateur.</p>
+      <p class="pied">JavaScript · WebGL2 · CSS · C#</p>
+      <div class="projet-plus" hidden><h4>Fond d'écran animé</h4><ul><li>Un cerisier, un lac, la lune, des nuages, des collines et des pétales qui tombent, tout dessiné en caractères par le code, sans image de fond.</li><li>Des dizaines de milliers de caractères animés en temps réel : rafales de vent, rayons de lumière, caméra lente et reflets dans le lac.</li><li>Une journée complète en 6 minutes : lever du soleil, journée rose et dorée, crépuscule, nuit étoilée.</li><li>Un petit samouraï et son chat : ils s'entraînent et mangent le jour, dorment la nuit, et vivent une aventure différente chaque jour (papillon, pêche, cerf-volant, flûte, balayage des pétales).</li><li>Chaque nuit, un monstre sort du lac et le samouraï le découpe en pétales.</li><li>Densité, vent, pétales et vitesse réglables. Compatible Lively Wallpaper et Wallpaper Engine.</li></ul><h4>Tout Windows en sakura</h4><ul><li>Écran de veille, vidéo et image pour l'écran de verrouillage.</li><li>Thème Windows : couleur d'accent rose, curseurs sakura et sélection de texte rose.</li><li>Barre des tâches, menu Démarrer, réglages rapides, Paramètres et Explorateur restylés avec Windhawk, plus un mod Windhawk fait maison pour le panneau Widgets.</li><li>Couleurs pour Windows Terminal.</li><li>Un petit programme en C# : bruit de touches dans la barre d'adresse de Chrome, et sélection qui reste rose.</li></ul><h4>Extension Chrome et Firefox</h4><ul><li>Nouvel onglet animé avec horloge et barre de recherche.</li><li>Une barre latérale sur tous les sites : applications, historique, favoris, téléchargements et réglages. WhatsApp, Discord, Spotify, YouTube, Twitch, ChatGPT et Claude s'ouvrent dans un panneau à côté.</li><li>Bloqueur de publicités, bruit de touches et lettres roses pendant la frappe, habillage pour Brave Search.</li><li>Un lecteur de musique : recherche par titre, artiste ou paroles avec les pochettes, morceaux complets lus via YouTube en arrière-plan, playlists, lecture aléatoire et répétition, fichiers perso et liens collés.</li><li>Mises à jour automatiques. La version Firefox est signée par Mozilla.</li></ul><h4>Autres applications</h4><ul><li>Des thèmes pour ChatGPT et pour l'application Claude, plus une extension Claude (« Sidekick ») : onglets de chat pour plusieurs IA, prompts enregistrés, notes, tâches et routines.</li><li>Sélection rose dans Obsidian et VS Code.</li></ul></div>
+      <a class="lien mag" href="https://github.com/Alimdrr/sakura-night" target="_blank" rel="noopener noreferrer">Voir sur GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </article>
+    <article class="projet attend">
+      <span class="quand">Projet perso · en cours</span>
+      <h3>Throw a Brick for a City</h3>
+      <p>Un jeu Roblox : on lance une brique avec une jauge de timing, elle ricoche le long d'une piste, et une ville se construit là où elle atterrit.</p>
+      <p>On collectionne les villes, on les pose sur sa planète, on s'entraîne pour lancer plus loin. Le jeu tourne avec une partie serveur et une partie client.</p>
+      <p class="pied">Roblox Studio · Luau</p>
+      <div class="projet-plus" hidden><h4>En détail</h4><ul><li>Le lancer se fait avec une jauge de timing.</li><li>La brique ricoche le long d'une piste avant de s'arrêter.</li><li>Une ville se construit là où la brique atterrit, puis se pose sur la planète du joueur.</li><li>On s'entraîne pour lancer de plus en plus loin.</li><li>Le code est séparé entre le serveur et le client.</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- CENTRES D'INTÉRÊT -->
+<section id="interets">
+  <header class="tete"><span class="num">04</span><h2><span class="masque"><span>Centres d'intérêt</span></span></h2></header>
+  <ul class="interets">
+    <li class="attend"><span class="grand">7 ans</span><div><h3>Karaté</h3><p>Sept ans en club, avec des compétitions au niveau régional. Le karaté m'a appris la discipline, le respect, la persévérance et à garder mon calme sous pression.</p></div></li>
+    <li class="attend"><span class="grand">IA</span><div><h3>Créer avec l'IA</h3><p>Quand j'ai une idée, je la construis avec l'IA : c'est comme ça que sont nés Al-Firdaws et le thème Sakura Night.</p></div></li>
+    <li class="attend"><span class="grand">▶</span><div><h3>Les jeux vidéo</h3><p>J'y joue, et j'en crée un sur Roblox.</p></div></li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <header class="tete"><span class="num">05</span><h2><span class="masque"><span>Mes contacts</span></span></h2></header>
+  <a class="mail attend" href="mailto:ali.lhn2122@gmail.com"><span>ali.lhn2122@gmail.com</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+  <div class="reseaux attend">
+    <a class="btn trait mag" href="https://github.com/Alimdrr" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+    <a class="btn trait mag" href="https://www.linkedin.com/in/ali-lahnin-366b5a38a/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
+    <a class="btn trait mag" href="CV-Ali-Lahnin.pdf" target="_blank" rel="noopener noreferrer">Mon CV (PDF)</a>
+  </div>
+  <footer><span>© 2026 Ali Lahnin</span><span>SAÉ 1.06 · IUT d'Auxerre</span></footer>
+</section>
+</main>
+<div class="fiche-projet" aria-hidden="true">
+  <div class="fp-fond"></div>
+  <div class="fp-media"></div>
+  <aside class="fp-panneau" role="dialog" aria-modal="true" aria-label="Détail du projet">
+    <button type="button" class="fp-fermer mag" aria-label="Fermer">×</button>
+    <div class="fp-contenu"></div>
+  </aside>
+</div>
+<dialog class="visionneuse" aria-label="Image agrandie"><img alt=""><p></p></dialog>
+
+<script>
+{
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fin = matchMedia('(pointer: fine)').matches;
+  const racine = document.documentElement;
+
+  /* Grille éclairée autour de la souris */
+  if (fin) addEventListener('pointermove', e => { racine.style.setProperty('--mx', e.clientX + 'px'); racine.style.setProperty('--my', e.clientY + 'px'); }, {passive: true});
+
+  /* Sommaire : section active + ligne de progression */
+  const liens = [...document.querySelectorAll('.sommaire a')];
+  const rempli = document.querySelector('.rempli');
+  const nav = document.querySelector('.sommaire'), pastille = nav.querySelector('.pastille');
+  const sections = liens.map(l => document.querySelector(l.hash));
+  // Clic sur un bouton : la pastille va à ce bouton et y reste pendant le défilement
+  let cible = null, finClic = 0;
+  const finProfilY = () => sections[2].getBoundingClientRect().top + scrollY - innerHeight * .45;   // dès que Compétences (3e bouton) devient la section active
+  liens.forEach((l, k) => l.addEventListener('click', () => {
+    cible = k;
+    // La barre part tout de suite vers sa place finale, la pastille avec elle
+    const y = Math.min(sections[k].getBoundingClientRect().top + scrollY, racine.scrollHeight - innerHeight);
+    const veut = innerWidth > 1100 && y > finProfilY();
+    if (veut !== nav.classList.contains('dock')) basculer(veut); else placePastille();
+    clearTimeout(finClic); finClic = setTimeout(relacher, 1500);
+  }));
+  const relacher = () => { clearTimeout(finClic); finClic = setTimeout(() => { cible = null; placePastille(); }, 180); };
+  addEventListener('scroll', () => { if (cible !== null) relacher(); }, { passive: true });
+  addEventListener('wheel', () => { cible = null; }, { passive: true });
+  addEventListener('touchstart', () => { cible = null; }, { passive: true });
+  let but = null, cur = null, boucle = 0;
+  const ecrire = r => {
+    pastille.style.width = r.w + 'px'; pastille.style.height = r.h + 'px';
+    pastille.style.transform = `translate(${r.x}px, ${r.y}px)`;
+  };
+  const lisser = () => {
+    boucle = 0;
+    if (nav.classList.contains('vole') || !but) return;
+    let reste = 0;
+    for (const k of ['x', 'y', 'w', 'h']) { cur[k] += (but[k] - cur[k]) * .16; reste += Math.abs(but[k] - cur[k]); }
+    if (reste < .3) cur = { ...but };
+    ecrire(cur);
+    if (reste >= .3) boucle = requestAnimationFrame(lisser);
+  };
+  const boite = a => ({ x: a.offsetLeft, y: a.offsetTop, w: a.offsetWidth, h: a.offsetHeight });
+  const placePastille = (net = false) => {
+    if (nav.classList.contains('vole')) return;   // on se recale à l'atterrissage
+    const y = scrollY, haut = sections.map((x, k) => k ? x.getBoundingClientRect().top + scrollY - innerHeight * .45 : 0);
+    let i = 0; while (i < haut.length - 1 && y >= haut[i + 1]) i++;
+    // Fin de section (18 % derniers) : la pastille suit le scroll comme une goutte.
+    // Elle s'étire vers le bouton suivant, puis se rétracte dessus : elle touche toujours un bouton.
+    let u = 0;
+    if (i < haut.length - 1) { const t = (y - haut[i]) / (haut[i + 1] - haut[i]); u = Math.min(1, Math.max(0, (t - .82) / .18)); }
+    if (scrollY >= racine.scrollHeight - innerHeight - 2) { i = liens.length - 1; u = 0; }
+    if (cible !== null) { i = cible; u = 0; }
+    const A = boite(liens[i]), B = boite(liens[Math.min(i + 1, liens.length - 1)]);
+    const lerp = (q, m) => ({ x: A.x + (B.x - A.x) * q, y: A.y + (B.y - A.y) * q, w: A.w + (B.w - A.w) * q, h: A.h + (B.h - A.h) * q });
+    const doux = q => q * q * (3 - 2 * q), avant = lerp(doux(Math.min(1, u * 2))), arriere = lerp(doux(Math.max(0, u * 2 - 1)));
+    const x0 = Math.min(avant.x, arriere.x), y0 = Math.min(avant.y, arriere.y);
+    but = { x: x0, y: y0, w: Math.max(avant.x + avant.w, arriere.x + arriere.w) - x0, h: Math.max(avant.y + avant.h, arriere.y + arriere.h) - y0 };
+    const k = u < .5 ? i : i + 1;   // texte blanc : le bouton où la pastille est ancrée
+    liens.forEach((l, n) => l.classList.toggle('actif', n === k));
+    pastille.style.opacity = '';
+    if (net || !cur) { cur = { ...but }; ecrire(cur); return; }
+    if (!boucle) boucle = requestAnimationFrame(lisser);
+  };;
+  // Bascule côté <-> barre du bas : chaque lien s'envole de son ancienne place vers la nouvelle, l'un après l'autre
+  const fond = nav.querySelector('.fond');
+  let finVol = 0;
+  const basculer = dock => {
+    // Part de la position réelle à l'écran (même en plein vol) : pas de saut
+    const tous = [...liens, fond, pastille];
+    const avant = tous.map(e => e.getBoundingClientRect());
+    tous.forEach(e => e.getAnimations().forEach(a => a.cancel()));
+    nav.classList.toggle('dock', dock);
+    nav.classList.remove('vole');
+    placePastille(true);
+    if (calme) return;
+    nav.classList.add('vole');                 // coupe les transitions CSS pendant le vol
+    const D = 620, S = 0, ease = 'cubic-bezier(.45,0,.2,1)', n = liens.length;
+    tous.forEach((e, k) => {
+      const a = avant[k], b = e.getBoundingClientRect(), T = e === pastille ? pastille.style.transform : '';
+      const debut = { transform: `translate(${a.left - b.left}px, ${a.top - b.top}px) ${T}` }, finK = { transform: T || 'none' };
+      if (e === fond || e === pastille) { debut.width = a.width + 'px'; debut.height = a.height + 'px'; finK.width = b.width + 'px'; finK.height = b.height + 'px'; }
+      if (e === fond) { debut.borderRadius = dock ? '30px' : '99px'; finK.borderRadius = dock ? '99px' : '30px'; }
+      const retard = k < n ? (dock ? k : n - 1 - k) * S : 0;
+      // Les boutons s'effacent pendant le trajet (sinon ils passent en escalier) : seule la bulle et la pastille voyagent
+      const images = k < n ? [{ ...debut, opacity: 1 }, { opacity: 0, offset: .2 }, { opacity: 0, offset: .75 }, { ...finK, opacity: 1 }] : [debut, finK];
+      e.animate(images, { duration: k < n ? D : D + S * (n - 1), delay: retard, easing: ease, fill: 'backwards' });
+    });
+    clearTimeout(finVol);
+    finVol = setTimeout(() => { nav.classList.remove('vole'); placePastille(); }, D + S * n + 40);
+  };
+  addEventListener('resize', placePastille);
+  document.fonts && document.fonts.ready.then(placePastille);
+  const vigie = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) placePastille();
+  }), {rootMargin: '-45% 0px -55% 0px'});
+  document.querySelectorAll('main section').forEach(s => vigie.observe(s));
+  const majDefil = () => {
+    const max = racine.scrollHeight - innerHeight;
+    rempli.style.transform = `scale${innerWidth > 1100 && !nav.classList.contains('dock') ? 'Y' : 'X'}(${max > 0 ? scrollY / max : 0})`;
+    // Dès qu'on défile : bulle autour du sommaire. Fin du Profil : il descend en barre en bas.
+    nav.classList.toggle('bulle', scrollY > 60);
+    const finProfil = finProfilY();
+    const veutDock = innerWidth > 1100 && (nav.classList.contains('dock') ? scrollY > finProfil - 180 : scrollY > finProfil);   // marge de 180 px : pas d'aller-retour près du seuil
+    if (cible === null && veutDock !== nav.classList.contains('dock')) basculer(veutDock);
+    placePastille();
+  };
+  addEventListener('scroll', majDefil, {passive: true}); addEventListener('resize', majDefil); majDefil();
+
+  /* Fiche de l'accueil : elle penche vers la souris */
+  const badge = document.querySelector('.badge');
+  if (fin && !calme) {
+    badge.addEventListener('pointermove', e => {
+      const r = badge.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      badge.style.transform = `perspective(800px) rotateY(${x * 14}deg) rotateX(${-y * 14}deg)`;
+      badge.style.setProperty('--gx', (x + .5) * 100 + '%'); badge.style.setProperty('--gy', (y + .5) * 100 + '%');
+    });
+    badge.addEventListener('pointerleave', () => badge.style.transform = '');
+  }
+
+  /* Apparition au défilement */
+  if (!calme) {
+    const vus = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vu'); vus.unobserve(e.target); } }), {threshold: .15, rootMargin: '0px 0px -8% 0px'});
+    document.querySelectorAll('.attend, .tete').forEach(b => {
+      const freres = [...b.parentNode.children].filter(x => x.classList.contains('attend'));
+      b.style.setProperty('--d', Math.max(0, freres.indexOf(b)) * 80 + 'ms');
+      vus.observe(b);
+    });
+    racine.classList.add('anime');
+  }
+
+  /* Compétences : un seul pli ouvert à la fois */
+  const plis = [...document.querySelectorAll('.pli')];
+  plis.forEach(p => p.querySelector('.pli-tete').addEventListener('click', () => {
+    const ouvrir = !p.classList.contains('ouvert');
+    plis.forEach(q => { q.classList.remove('ouvert'); q.querySelector('.pli-tete').setAttribute('aria-expanded', 'false'); });
+    if (ouvrir) { p.classList.add('ouvert'); p.querySelector('.pli-tete').setAttribute('aria-expanded', 'true'); }
+  }));
+
+  /* Cartes photo : elles surgissent quand on les voit */
+  const vitrine = document.querySelector('.vitrine'), textes = document.querySelector('.projets');
+  const cartes = [...document.querySelectorAll('.carte-photo')];
+  const vueCarte = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('vue'); }), {threshold: .2});
+  cartes.forEach(c => vueCarte.observe(c));
+
+  /* Clic sur une image : elle s'envole sur le côté, un panneau présente le projet,
+     et l'image suit la souris tant que le panneau est ouvert */
+  const fiche = document.querySelector('.fiche-projet'), fpMedia = fiche.querySelector('.fp-media'), fpContenu = fiche.querySelector('.fp-contenu');
+  const grand = () => innerWidth > 900;
+  let carteOuverte = null, vol = null, envol = null;
+  const place = r => {   // où l'image se pose
+    const w = grand() ? Math.min(innerWidth * .47, (innerHeight * .78) * r.width / r.height) : innerWidth - 32;
+    const h = w * r.height / r.width;
+    return grand() ? {l: Math.max(innerWidth * .05, (innerWidth - Math.min(innerWidth * .44, 560) - w) / 2), t: (innerHeight - h) / 2, w, h} : {l: 16, t: 20, w, h};
+  };
+  const inverse = (r, k, rot) => `translate(${r.left - k.l}px, ${r.top - k.t}px) scale(${r.width / k.w}, ${r.height / k.h}) rotate(${rot})`;
+  const ouvrir = c => {
+    if (carteOuverte) return;
+    carteOuverte = c;
+    c.style.setProperty('--hx', 0); c.style.setProperty('--hy', 0);
+    const idx = [...vitrine.children].indexOf(c), art = textes.children[idx];
+    fpContenu.innerHTML = art.innerHTML;
+    fpContenu.querySelector('.projet-plus')?.removeAttribute('hidden');
+    fpContenu.querySelectorAll('.attend').forEach(e => e.classList.remove('attend'));
+    fiche.querySelector('.fp-panneau').scrollTop = 0;
+    const src = c.querySelector('.cadre'), r = src.getBoundingClientRect(), k = place(r);
+    vol = document.createElement('div'); vol.className = 'fp-vol';
+    vol.innerHTML = '<div class="fp-tilt"><span class="fp-reflet"></span></div>';
+    const cad = src.cloneNode(true), v = cad.querySelector('video'), v0 = src.querySelector('video');
+    vol.firstChild.prepend(cad);
+    if (v) { v.muted = true; v.currentTime = v0.currentTime; v.play().catch(() => {}); }
+    Object.assign(vol.style, {left: k.l + 'px', top: k.t + 'px', width: k.w + 'px', height: k.h + 'px'});
+    fpMedia.appendChild(vol);
+    c.classList.add('partie');
+    fiche.classList.add('ouverte'); fiche.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('fige');
+    envol = vol.animate([
+      {transform: inverse(r, k, getComputedStyle(c).getPropertyValue('--rot') || '0deg')},
+      {transform: 'none'}
+    ], {duration: calme ? 1 : 900, easing: 'cubic-bezier(.2, 1.2, .3, 1)', fill: 'forwards'});
+    suivre();
+    fiche.querySelector('.fp-fermer').focus({preventScroll: true});
+  };
+  const fermer = () => {
+    if (!carteOuverte || !vol) return;
+    const c = carteOuverte, v = vol, r = c.querySelector('.cadre').getBoundingClientRect();
+    const k = {l: parseFloat(v.style.left), t: parseFloat(v.style.top), w: parseFloat(v.style.width), h: parseFloat(v.style.height)};
+    carteOuverte = null; vol = null; cancelAnimationFrame(tiltAnim); v.firstChild.style.transform = '';
+    fiche.classList.remove('ouverte'); fiche.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('fige');
+    const retour = v.animate([{transform: 'none'}, {transform: inverse(r, k, getComputedStyle(c).getPropertyValue('--rot') || '0deg')}],
+      {duration: calme ? 1 : 650, easing: 'cubic-bezier(.65, 0, .25, 1)', fill: 'forwards'});
+    retour.onfinish = () => { v.remove(); c.classList.remove('partie'); c.focus({preventScroll: true}); };
+  };
+  /* L'image ouverte penche vers la souris, avec un reflet et un léger flottement */
+  let mx = 0, my = 0, tx = 0, ty = 0, tiltAnim = 0;
+  fiche.addEventListener('pointermove', e => {
+    if (!vol) return;
+    const r = vol.getBoundingClientRect();
+    mx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (r.width / 1.4)));
+    my = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (r.height / 1.4)));
+  });
+  fiche.addEventListener('pointerleave', () => { mx = my = 0; });
+  const suivre = () => {
+    cancelAnimationFrame(tiltAnim);
+    if (calme || !vol) return;
+    const pas = t => {
+      if (!vol) return;
+      tx += (mx - tx) * .08; ty += (my - ty) * .08;
+      const flotte = Math.sin(t / 900) * 5, tilt = vol.firstChild;
+      tilt.style.transform = `perspective(1200px) translate3d(${tx * 14}px, ${ty * 10 + flotte}px, 0) rotateX(${-ty * 9}deg) rotateY(${tx * 13}deg)`;
+      tilt.style.setProperty('--gx', `${50 + tx * 45}%`); tilt.style.setProperty('--gy', `${50 + ty * 45}%`);
+      tilt.style.setProperty('--px', `${-tx * 16}px`); tilt.style.setProperty('--py', `${-ty * 12}px`);
+      tiltAnim = requestAnimationFrame(pas);
+    };
+    tiltAnim = requestAnimationFrame(pas);
+  };
+  for (const c of cartes) {
+    c.addEventListener('click', e => { e.preventDefault(); ouvrir(c); });
+    c.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && c.tagName !== 'A') { e.preventDefault(); ouvrir(c); } });
+    /* Survol dans la vitrine : la photo penche un peu vers la souris */
+    if (fin && !calme) {
+      c.addEventListener('pointermove', e => {
+        const r = c.getBoundingClientRect();
+        c.style.setProperty('--hx', ((e.clientX - r.left) / r.width - .5).toFixed(3));
+        c.style.setProperty('--hy', ((e.clientY - r.top) / r.height - .5).toFixed(3));
+      });
+      c.addEventListener('pointerleave', () => { c.style.setProperty('--hx', 0); c.style.setProperty('--hy', 0); });
+    }
+  }
+  fiche.querySelector('.fp-fond').addEventListener('click', fermer);
+  fiche.querySelector('.fp-media').addEventListener('click', fermer);
+  fiche.querySelector('.fp-fermer').addEventListener('click', fermer);
+  addEventListener('keydown', e => { if (e.key === 'Escape') fermer(); });
+
+  /* Preuves : clic = image en grand */
+  const vis = document.querySelector('.visionneuse');
+  for (const b of document.querySelectorAll('.zoom')) b.addEventListener('click', () => {
+    const im = b.querySelector('img'); vis.querySelector('img').src = im.src; vis.querySelector('img').alt = im.alt;
+    vis.querySelector('p').innerHTML = b.closest('figure').querySelector('figcaption').innerHTML; vis.showModal();
+  });
+  vis.addEventListener('click', () => vis.close());
+
+  /* Boutons magnétiques */
+  if (fin && !calme) for (const b of document.querySelectorAll('.mag')) {
+    const force = b.closest('.sommaire') ? .2 : .32;
+    b.addEventListener('pointermove', e => {
+      const r = b.getBoundingClientRect();
+      b.style.translate = `${(e.clientX - r.left - r.width / 2) * force}px ${(e.clientY - r.top - r.height / 2) * force}px`;
+    });
+    b.addEventListener('pointerleave', () => b.style.translate = '0 0');
+  }
+}
+</script>
+<script>
+/* Fond réseau : des nœuds qui dérivent, se relient entre eux et vers la souris ; un clic envoie une onde */
+(() => {
+  const cv = document.getElementById('reseau'), ctx = cv.getContext('2d');
+  const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, dpr, noeuds = [], souris = { x: -999, y: -999 }, ondes = [];
+  const taille = () => {
+    dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.min(70, Math.round(W * H / 18000));
+    noeuds = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, r: Math.random() * 1.4 + .8 }));
+  };
+  addEventListener('resize', taille); taille();
+  addEventListener('pointermove', e => { souris.x = e.clientX; souris.y = e.clientY; });
+  document.addEventListener('pointerleave', () => { souris.x = souris.y = -999; });
+  addEventListener('pointerdown', e => ondes.push({ x: e.clientX, y: e.clientY, r: 0 }));
+  const LIEN = 130, ZONE = 170;
+  // Animé seulement en haut de la page : plus bas il se fige (moins de calcul pendant la lecture)
+  let actif = true;
+  const veille = () => {
+    const doit = scrollY < innerHeight * 1.2;
+    cv.style.opacity = doit ? '' : '.5';   // plus bas : image figée et plus discrète
+    if (doit && !actif) { actif = true; requestAnimationFrame(dessine); }
+    else if (!doit) actif = false;
+  };
+  addEventListener('scroll', veille, { passive: true });
+  const dessine = () => {
+    if (!actif) return;
+    ctx.clearRect(0, 0, W, H);
+    for (const o of ondes) o.r += 6;
+    ondes = ondes.filter(o => o.r < 420);
+    for (const p of noeuds) {
+      if (!calme) { p.x += p.vx; p.y += p.vy; }
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+      const dx = p.x - souris.x, dy = p.y - souris.y, d = Math.hypot(dx, dy);
+      if (d < ZONE && d > 0) { p.x += dx / d * .6; p.y += dy / d * .6; }
+      for (const o of ondes) { const e = Math.hypot(p.x - o.x, p.y - o.y); if (Math.abs(e - o.r) < 18 && e > 0) { p.x += (p.x - o.x) / e * 2; p.y += (p.y - o.y) / e * 2; } }
+    }
+    for (let i = 0; i < noeuds.length; i++) {
+      const a = noeuds[i];
+      for (let j = i + 1; j < noeuds.length; j++) {
+        const b = noeuds[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+        if (d < LIEN) { ctx.strokeStyle = `rgba(120,160,240,${(1 - d / LIEN) * .15})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+      }
+      const ds = Math.hypot(a.x - souris.x, a.y - souris.y);
+      if (ds < ZONE + 40) { ctx.strokeStyle = `rgba(96,165,250,${(1 - ds / (ZONE + 40)) * .55})`; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(souris.x, souris.y); ctx.stroke(); }
+      const proche = ds < ZONE + 40;
+      ctx.fillStyle = proche ? 'rgba(147,197,253,.95)' : 'rgba(148,170,220,.32)';
+      ctx.beginPath(); ctx.arc(a.x, a.y, proche ? a.r + .8 : a.r, 0, 7); ctx.fill();
+    }
+    for (const o of ondes) { ctx.strokeStyle = `rgba(96,165,250,${.35 * (1 - o.r / 420)})`; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(o.x, o.y, o.r, 0, 7); ctx.stroke(); }
+    requestAnimationFrame(dessine);
+  };
+  dessine();
+})();
+</script>
+</body>
+</html>
